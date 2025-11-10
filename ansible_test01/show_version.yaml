@@ -1,0 +1,16 @@
+---
+- name: Run show version on Cisco IOS devices
+  hosts: mxjuar03as01.aligntech.com
+  gather_facts: no
+  connection: network_cli
+
+  tasks:
+    - name: Run show version
+      cisco.ios.ios_command:
+        commands:
+          - show version
+      register: output
+
+    - name: Print the output
+      ansible.builtin.debug:
+        var: output.stdout_lines

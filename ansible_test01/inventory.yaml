@@ -1,0 +1,16 @@
+---
+all:
+  vars:
+    ansible_user: e-munoz
+    ansible_ssh_pass: Networking-2026!az
+    ansible_connection: network_cli
+    ansible_network_os: ios
+
+  hosts:
+    mxjuar03as01.aligntech.com:
+    # mxjuar02as02.aligntech.com:
+    # mxjuar02as03.aligntech.com:
+    # mxjuar02as04.aligntech.com:
+    # mxjuar02as06.aligntech.com:
+    # mxjuar02as07.aligntech.com:
+    # mxjuar02as08.aligntech.com:
